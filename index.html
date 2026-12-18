@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pipeline Status Board</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card" aria-labelledby="headline">
+      <div class="badge-row">
+        <span class="badge">Mission Ready</span>
+        <span class="port-tag">Container Port: 80</span>
+      </div>
+
+      <h1 id="headline">Release v1: Live on EC2</h1>
+      <p class="subtitle">
+        Jenkins + Docker + AWS EC2 deployment board &mdash; routing
+        <strong>8097 (test)</strong> and <strong>8098 (live)</strong> to container port 80.
+      </p>
+
+      <div class="actions">
+        <button id="ping-btn" type="button">Check Pipeline Status</button>
+      </div>
+
+      <div id="status-output" class="status-output" role="status" aria-live="polite">
+        Awaiting status check...
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
