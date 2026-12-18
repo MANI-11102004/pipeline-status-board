@@ -1,2 +1,2 @@
-FROM nginx:alpine
+FORM nginx:alpine
 COPY . /usr/share/nginx/html
